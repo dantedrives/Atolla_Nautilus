@@ -26,7 +26,7 @@ install the official release from Qu-Bit.
 
 Nautilus installs firmware from its USB drive:
 
-1. Download `Atolla_v1.0.zip` from the [Releases page](../../releases/latest) and unzip it.
+1. Download `Nautilus_Atolla_v1.0.zip` from the [Releases page](../../releases/latest) and unzip it.
    Copy `Nautilus_Atolla_v1.0.bin` onto the Nautilus USB drive. Make sure it is the only
    `.bin` file on the drive.
 2. Safely eject the drive and plug it back into the Nautilus.
