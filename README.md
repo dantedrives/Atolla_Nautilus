@@ -16,8 +16,7 @@ sharing the Nautilus firmware reconstruction.
 
 **Unofficial firmware. This is NOT official Qu-Bit firmware and it is NOT supported by Qu-Bit
 Electronix.** Please DO NOT contact Qu-Bit for help, questions or troubleshooting of this
-firmware. Qu-Bit has allowed it to be shared on that condition. This is designed to only run
-on a Qu-Bit Nautilus.
+firmware. This is designed to only run on a Qu-Bit Nautilus.
 
 Installing this unofficial firmware is at your own risk. To go back to the stock firmware,
 install the official release from Qu-Bit.
